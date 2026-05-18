@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+</head>
+<body>
+   <a href="registration.html">Registration Form</a><br>
+    <a href="form.html">Login Page</a><br>
+    <a href="tables.html">Table</a>
+    <h1>Registration Form</h1>
+    <form>
+        <label for="first name">First Name</label><br>
+        <input type="text" id="first name" name="first name" placeholder="First Name" required><br><br>
+        <label for="lastname">Last Name</label><br>
+        <input type="text" id="lastname" name="lastname" placeholder="Last Name" required><br><br>
+        <label for="email">Email</label><br>
+        <input type="email" id="email" name="email" placeholder="Email" required><br><br>
+        
+        <label>Gender</label><br>
+        <label for="male">Male</label>
+        <input type="radio" name="gender" value="male" id="male" required>
+        <label for="female">Female</label>
+        <input type="radio" name="gender" value="female" id="female" required><br><br>
+        <label for="courses">Select Options</label><br>
+            <select name="courses" id="courses">
+                <option value="web dev">Web Development</option>
+                <option value="data analysis">Data Analysis</option>
+                <option value="UI/UX design">UI/UX Design</option>
+                <option value="catering">Catering</option>
+                <option value="graphics design">Graphics Design</option>
+                <option value="photography">Photography</option>
+                <option value="videography">Videography</option>
+                <option value="hairstyling">Hairstyling</option>
+            </select><br><br>
+        <label for="submit"></label>
+        <input type="submit" id="submit" name="Submit">
+    </form>
+</body>
+</html>
